@@ -1,0 +1,329 @@
+{
+  "status": "passed",
+  "checks_count": 79,
+  "checks": [
+    {
+      "name": "binary search empty",
+      "status": "passed"
+    },
+    {
+      "name": "binary search first",
+      "status": "passed"
+    },
+    {
+      "name": "binary search last",
+      "status": "passed"
+    },
+    {
+      "name": "binary search absent below",
+      "status": "passed"
+    },
+    {
+      "name": "binary search absent between",
+      "status": "passed"
+    },
+    {
+      "name": "binary search absent above",
+      "status": "passed"
+    },
+    {
+      "name": "binary search duplicate target",
+      "status": "passed"
+    },
+    {
+      "name": "linear first duplicate",
+      "status": "passed"
+    },
+    {
+      "name": "linear absent",
+      "status": "passed"
+    },
+    {
+      "name": "parentheses ''",
+      "status": "passed"
+    },
+    {
+      "name": "parentheses '()'",
+      "status": "passed"
+    },
+    {
+      "name": "parentheses '(()'",
+      "status": "passed"
+    },
+    {
+      "name": "parentheses '())'",
+      "status": "passed"
+    },
+    {
+      "name": "parentheses ')('",
+      "status": "passed"
+    },
+    {
+      "name": "parentheses 'a(b)c'",
+      "status": "passed"
+    },
+    {
+      "name": "BFS self-loop",
+      "status": "passed"
+    },
+    {
+      "name": "BFS isolated start",
+      "status": "passed"
+    },
+    {
+      "name": "BFS repeated neighbors",
+      "status": "passed"
+    },
+    {
+      "name": "insertion sort reference comparison 0",
+      "status": "passed"
+    },
+    {
+      "name": "insertion sort reference comparison 1",
+      "status": "passed"
+    },
+    {
+      "name": "insertion sort reference comparison 2",
+      "status": "passed"
+    },
+    {
+      "name": "insertion sort reference comparison 3",
+      "status": "passed"
+    },
+    {
+      "name": "insertion sort reference comparison 4",
+      "status": "passed"
+    },
+    {
+      "name": "insertion sort reference comparison 5",
+      "status": "passed"
+    },
+    {
+      "name": "insertion sort reference comparison 6",
+      "status": "passed"
+    },
+    {
+      "name": "insertion sort reference comparison 7",
+      "status": "passed"
+    },
+    {
+      "name": "insertion sort reference comparison 8",
+      "status": "passed"
+    },
+    {
+      "name": "insertion sort reference comparison 9",
+      "status": "passed"
+    },
+    {
+      "name": "insertion sort reference comparison 10",
+      "status": "passed"
+    },
+    {
+      "name": "insertion sort reference comparison 11",
+      "status": "passed"
+    },
+    {
+      "name": "insertion sort reference comparison 12",
+      "status": "passed"
+    },
+    {
+      "name": "insertion sort reference comparison 13",
+      "status": "passed"
+    },
+    {
+      "name": "insertion sort reference comparison 14",
+      "status": "passed"
+    },
+    {
+      "name": "insertion sort reference comparison 15",
+      "status": "passed"
+    },
+    {
+      "name": "insertion sort reference comparison 16",
+      "status": "passed"
+    },
+    {
+      "name": "insertion sort reference comparison 17",
+      "status": "passed"
+    },
+    {
+      "name": "insertion sort reference comparison 18",
+      "status": "passed"
+    },
+    {
+      "name": "insertion sort reference comparison 19",
+      "status": "passed"
+    },
+    {
+      "name": "insertion sort reference comparison 20",
+      "status": "passed"
+    },
+    {
+      "name": "insertion sort reference comparison 21",
+      "status": "passed"
+    },
+    {
+      "name": "insertion sort reference comparison 22",
+      "status": "passed"
+    },
+    {
+      "name": "insertion sort reference comparison 23",
+      "status": "passed"
+    },
+    {
+      "name": "insertion sort reference comparison 24",
+      "status": "passed"
+    },
+    {
+      "name": "insertion sort reference comparison 25",
+      "status": "passed"
+    },
+    {
+      "name": "insertion sort reference comparison 26",
+      "status": "passed"
+    },
+    {
+      "name": "insertion sort reference comparison 27",
+      "status": "passed"
+    },
+    {
+      "name": "insertion sort reference comparison 28",
+      "status": "passed"
+    },
+    {
+      "name": "insertion sort reference comparison 29",
+      "status": "passed"
+    },
+    {
+      "name": "insertion sort reference comparison 30",
+      "status": "passed"
+    },
+    {
+      "name": "insertion sort reference comparison 31",
+      "status": "passed"
+    },
+    {
+      "name": "insertion sort reference comparison 32",
+      "status": "passed"
+    },
+    {
+      "name": "insertion sort reference comparison 33",
+      "status": "passed"
+    },
+    {
+      "name": "insertion sort reference comparison 34",
+      "status": "passed"
+    },
+    {
+      "name": "insertion sort reference comparison 35",
+      "status": "passed"
+    },
+    {
+      "name": "insertion sort reference comparison 36",
+      "status": "passed"
+    },
+    {
+      "name": "insertion sort reference comparison 37",
+      "status": "passed"
+    },
+    {
+      "name": "insertion sort reference comparison 38",
+      "status": "passed"
+    },
+    {
+      "name": "insertion sort reference comparison 39",
+      "status": "passed"
+    },
+    {
+      "name": "insertion sort reference comparison 40",
+      "status": "passed"
+    },
+    {
+      "name": "insertion sort reference comparison 41",
+      "status": "passed"
+    },
+    {
+      "name": "insertion sort reference comparison 42",
+      "status": "passed"
+    },
+    {
+      "name": "insertion sort reference comparison 43",
+      "status": "passed"
+    },
+    {
+      "name": "insertion sort reference comparison 44",
+      "status": "passed"
+    },
+    {
+      "name": "insertion sort reference comparison 45",
+      "status": "passed"
+    },
+    {
+      "name": "insertion sort reference comparison 46",
+      "status": "passed"
+    },
+    {
+      "name": "insertion sort reference comparison 47",
+      "status": "passed"
+    },
+    {
+      "name": "insertion sort reference comparison 48",
+      "status": "passed"
+    },
+    {
+      "name": "insertion sort reference comparison 49",
+      "status": "passed"
+    },
+    {
+      "name": "factorial zero",
+      "status": "passed"
+    },
+    {
+      "name": "factorial one",
+      "status": "passed"
+    },
+    {
+      "name": "factorial rejects -1",
+      "status": "passed"
+    },
+    {
+      "name": "factorial rejects 2.5",
+      "status": "passed"
+    },
+    {
+      "name": "factorial rejects True",
+      "status": "passed"
+    },
+    {
+      "name": "Fibonacci 1",
+      "status": "passed"
+    },
+    {
+      "name": "Fibonacci 2",
+      "status": "passed"
+    },
+    {
+      "name": "Fibonacci 20",
+      "status": "passed"
+    },
+    {
+      "name": "parse zero is valid",
+      "status": "passed"
+    },
+    {
+      "name": "parse negative",
+      "status": "passed"
+    },
+    {
+      "name": "parse empty",
+      "status": "passed"
+    }
+  ],
+  "integrity": [
+    "record counts",
+    "split union and disjointness",
+    "group disjointness",
+    "CSV code and Tamil round-trip"
+  ],
+  "limits": "Only selected Python algorithms received edge-case tests; no claim of exhaustive testing."
+}

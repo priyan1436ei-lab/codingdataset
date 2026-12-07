@@ -1,0 +1,411 @@
+{
+  "executed_example_scope": "Trusted authored snippets only; exact example-output checks, not proof of general correctness.",
+  "results": [
+    {
+      "id": "note-001",
+      "language": "Python",
+      "status": "passed",
+      "actual_output": "3.5\n3\n-4",
+      "check": "exact stdout match to authored expected output"
+    },
+    {
+      "id": "note-002",
+      "language": "Python",
+      "status": "passed",
+      "actual_output": "B",
+      "check": "exact stdout match to authored expected output"
+    },
+    {
+      "id": "note-003",
+      "language": "Python",
+      "status": "passed",
+      "actual_output": "15",
+      "check": "exact stdout match to authored expected output"
+    },
+    {
+      "id": "note-004",
+      "language": "Python",
+      "status": "passed",
+      "actual_output": "14",
+      "check": "exact stdout match to authored expected output"
+    },
+    {
+      "id": "note-005",
+      "language": "Python",
+      "status": "passed",
+      "actual_output": "[1, 2, 3]\n[1, 2]",
+      "check": "exact stdout match to authored expected output"
+    },
+    {
+      "id": "note-006",
+      "language": "JavaScript",
+      "status": "passed",
+      "actual_output": "9\n3\n1,2",
+      "check": "exact stdout match to authored expected output"
+    },
+    {
+      "id": "note-007",
+      "language": "JavaScript",
+      "status": "passed",
+      "actual_output": "false\ntrue\ntrue",
+      "check": "exact stdout match to authored expected output"
+    },
+    {
+      "id": "note-008",
+      "language": "JavaScript",
+      "status": "passed",
+      "actual_output": "4,16\n1,2,3,4",
+      "check": "exact stdout match to authored expected output"
+    },
+    {
+      "id": "note-009",
+      "language": "JavaScript",
+      "status": "passed",
+      "actual_output": "8",
+      "check": "exact stdout match to authored expected output"
+    },
+    {
+      "id": "note-010",
+      "language": "JavaScript",
+      "status": "passed",
+      "actual_output": "1\n2\n1",
+      "check": "exact stdout match to authored expected output"
+    },
+    {
+      "id": "note-011",
+      "language": "C",
+      "status": "passed",
+      "actual_output": "3\n3.5\n-3",
+      "check": "exact stdout match to authored expected output"
+    },
+    {
+      "id": "note-012",
+      "language": "C",
+      "status": "passed",
+      "actual_output": "12",
+      "check": "exact stdout match to authored expected output"
+    },
+    {
+      "id": "note-013",
+      "language": "C",
+      "status": "passed",
+      "actual_output": "5",
+      "check": "exact stdout match to authored expected output"
+    },
+    {
+      "id": "note-014",
+      "language": "C",
+      "status": "passed",
+      "actual_output": "3\n4",
+      "check": "exact stdout match to authored expected output"
+    },
+    {
+      "id": "note-015",
+      "language": "C",
+      "status": "passed",
+      "actual_output": "6",
+      "check": "exact stdout match to authored expected output"
+    },
+    {
+      "id": "note-016",
+      "language": "C++",
+      "status": "passed",
+      "actual_output": "12",
+      "check": "exact stdout match to authored expected output"
+    },
+    {
+      "id": "note-017",
+      "language": "C++",
+      "status": "passed",
+      "actual_output": "3\n4",
+      "check": "exact stdout match to authored expected output"
+    },
+    {
+      "id": "note-018",
+      "language": "C++",
+      "status": "passed",
+      "actual_output": "true\nfalse",
+      "check": "exact stdout match to authored expected output"
+    },
+    {
+      "id": "note-019",
+      "language": "C++",
+      "status": "passed",
+      "actual_output": "3",
+      "check": "exact stdout match to authored expected output"
+    },
+    {
+      "id": "note-020",
+      "language": "C++",
+      "status": "passed",
+      "actual_output": "true\n8",
+      "check": "exact stdout match to authored expected output"
+    },
+    {
+      "id": "note-021",
+      "language": "Java",
+      "status": "not_executed",
+      "reason": "Java compiler unavailable"
+    },
+    {
+      "id": "note-022",
+      "language": "Java",
+      "status": "not_executed",
+      "reason": "Java compiler unavailable"
+    },
+    {
+      "id": "note-023",
+      "language": "Java",
+      "status": "not_executed",
+      "reason": "Java compiler unavailable"
+    },
+    {
+      "id": "note-024",
+      "language": "Java",
+      "status": "not_executed",
+      "reason": "Java compiler unavailable"
+    },
+    {
+      "id": "note-025",
+      "language": "Java",
+      "status": "not_executed",
+      "reason": "Java compiler unavailable"
+    },
+    {
+      "id": "note-026",
+      "language": "TypeScript",
+      "status": "not_executed",
+      "reason": "TypeScript compiler unavailable"
+    },
+    {
+      "id": "note-027",
+      "language": "TypeScript",
+      "status": "not_executed",
+      "reason": "TypeScript compiler unavailable"
+    },
+    {
+      "id": "note-028",
+      "language": "TypeScript",
+      "status": "not_executed",
+      "reason": "TypeScript compiler unavailable"
+    },
+    {
+      "id": "note-029",
+      "language": "TypeScript",
+      "status": "not_executed",
+      "reason": "TypeScript compiler unavailable"
+    },
+    {
+      "id": "note-030",
+      "language": "TypeScript",
+      "status": "not_executed",
+      "reason": "TypeScript compiler unavailable"
+    },
+    {
+      "id": "note-031",
+      "language": "SQL",
+      "status": "passed",
+      "actual_output": "Meena|90\nAsha|80",
+      "check": "exact stdout match to authored expected output"
+    },
+    {
+      "id": "note-032",
+      "language": "SQL",
+      "status": "passed",
+      "actual_output": "Asha|missing",
+      "check": "exact stdout match to authored expected output"
+    },
+    {
+      "id": "note-033",
+      "language": "SQL",
+      "status": "passed",
+      "actual_output": "IT|2|85.0",
+      "check": "exact stdout match to authored expected output"
+    },
+    {
+      "id": "note-034",
+      "language": "SQL",
+      "status": "passed",
+      "actual_output": "Asha|Loops\nRavi|none",
+      "check": "exact stdout match to authored expected output"
+    },
+    {
+      "id": "note-035",
+      "language": "SQL",
+      "status": "passed",
+      "actual_output": "10",
+      "check": "exact stdout match to authored expected output"
+    },
+    {
+      "id": "note-036",
+      "language": "HTML/CSS",
+      "status": "not_executed",
+      "reason": "No browser rendering or accessibility audit performed"
+    },
+    {
+      "id": "note-037",
+      "language": "HTML/CSS",
+      "status": "not_executed",
+      "reason": "No browser rendering or accessibility audit performed"
+    },
+    {
+      "id": "note-038",
+      "language": "HTML/CSS",
+      "status": "not_executed",
+      "reason": "No browser rendering or accessibility audit performed"
+    },
+    {
+      "id": "note-039",
+      "language": "HTML/CSS",
+      "status": "not_executed",
+      "reason": "No browser rendering or accessibility audit performed"
+    },
+    {
+      "id": "note-040",
+      "language": "HTML/CSS",
+      "status": "not_executed",
+      "reason": "No browser rendering or accessibility audit performed"
+    },
+    {
+      "id": "note-041",
+      "language": "Python",
+      "status": "passed",
+      "actual_output": "code 2\nlearn 1",
+      "check": "exact stdout match to authored expected output"
+    },
+    {
+      "id": "note-042",
+      "language": "Python",
+      "status": "passed",
+      "actual_output": "0\nNone",
+      "check": "exact stdout match to authored expected output"
+    },
+    {
+      "id": "note-043",
+      "language": "Python",
+      "status": "passed",
+      "actual_output": "2\nNone",
+      "check": "exact stdout match to authored expected output"
+    },
+    {
+      "id": "note-044",
+      "language": "Python",
+      "status": "passed",
+      "actual_output": "True\nFalse",
+      "check": "exact stdout match to authored expected output"
+    },
+    {
+      "id": "note-045",
+      "language": "Python",
+      "status": "passed",
+      "actual_output": "A B C D",
+      "check": "exact stdout match to authored expected output"
+    },
+    {
+      "id": "note-046",
+      "language": "Python",
+      "status": "passed",
+      "actual_output": "120\n1",
+      "check": "exact stdout match to authored expected output"
+    },
+    {
+      "id": "note-047",
+      "language": "Python",
+      "status": "passed",
+      "actual_output": "[1, 2, 3]\n[]",
+      "check": "exact stdout match to authored expected output"
+    },
+    {
+      "id": "note-048",
+      "language": "Python",
+      "status": "passed",
+      "actual_output": "55\n0",
+      "check": "exact stdout match to authored expected output"
+    },
+    {
+      "id": "note-049",
+      "language": "Python",
+      "status": "passed",
+      "actual_output": "42\nNone\n0",
+      "check": "exact stdout match to authored expected output"
+    },
+    {
+      "id": "note-050",
+      "language": "Python",
+      "status": "passed",
+      "actual_output": "3 boundary checks passed",
+      "check": "exact stdout match to authored expected output"
+    },
+    {
+      "id": "dialogue-001",
+      "language": "Python",
+      "status": "passed",
+      "actual_output": "10\n20",
+      "check": "exact stdout match to authored expected output"
+    },
+    {
+      "id": "dialogue-002",
+      "language": "Python",
+      "status": "passed",
+      "actual_output": "[1]\n[2]",
+      "check": "exact stdout match to authored expected output"
+    },
+    {
+      "id": "dialogue-003",
+      "language": "Python",
+      "status": "passed",
+      "actual_output": "Matched",
+      "check": "exact stdout match to authored expected output"
+    },
+    {
+      "id": "dialogue-004",
+      "language": "JavaScript",
+      "status": "passed",
+      "actual_output": "2,4",
+      "check": "exact stdout match to authored expected output"
+    },
+    {
+      "id": "dialogue-007",
+      "language": "Python",
+      "status": "passed",
+      "actual_output": "List is empty",
+      "check": "exact stdout match to authored expected output"
+    },
+    {
+      "id": "dialogue-008",
+      "language": "Python",
+      "status": "passed",
+      "actual_output": "True\nFalse",
+      "check": "exact stdout match to authored expected output"
+    },
+    {
+      "id": "dialogue-015",
+      "language": "Python",
+      "status": "passed",
+      "actual_output": "5",
+      "check": "exact stdout match to authored expected output"
+    },
+    {
+      "id": "dialogue-019",
+      "language": "Python",
+      "status": "passed",
+      "actual_output": "[('Asha',)]",
+      "check": "exact stdout match to authored expected output"
+    },
+    {
+      "id": "dialogue-022",
+      "language": "JavaScript",
+      "status": "passed",
+      "actual_output": "1,2,10\n10,2,1",
+      "check": "exact stdout match to authored expected output"
+    }
+  ],
+  "counts": {
+    "passed": 44,
+    "not_executed": 15
+  },
+  "schema_checks": "passed",
+  "group_overlap_check": "passed",
+  "expert_review": "not performed",
+  "html_browser_review": "not performed"
+}
